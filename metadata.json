@@ -1,0 +1,9 @@
+
+{
+  "name": "Sona Map",
+  "description": "Premium campus navigation for Sona College with road-following logic and virtual tour capabilities.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
